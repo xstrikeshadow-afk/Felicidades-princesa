@@ -4,7 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#09090d">
-<title>Un capítulo inolvidable | Juan & Valeria</title>
+
+<title>El comienzo de nuestros sueños | Juan & Valeria</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
 
@@ -25,7 +26,9 @@
  padding:0;
 }
 
-html { scroll-behavior:smooth; }
+html {
+ scroll-behavior:smooth;
+}
 
 body {
  background:var(--black);
@@ -35,6 +38,10 @@ body {
 }
 
 button { font-family:inherit; }
+
+.hidden { display:none !important; }
+
+/* FONDO ANIMADO */
 
 #particles {
  position:fixed;
@@ -50,13 +57,19 @@ button { font-family:inherit; }
  height:3px;
  background:var(--gold);
  border-radius:50%;
- opacity:.45;
+ opacity:.35;
  animation:float 9s infinite ease-in-out;
 }
 
 @keyframes float {
- 0%,100% { transform:translateY(0); opacity:.15; }
- 50% { transform:translateY(-35px); opacity:.8; }
+ 0%,100% {
+  transform:translateY(0);
+  opacity:.12;
+ }
+ 50% {
+  transform:translateY(-35px);
+  opacity:.8;
+ }
 }
 
 section {
@@ -65,7 +78,7 @@ section {
  padding:85px 22px;
 }
 
-.hidden { display:none !important; }
+/* PORTADA */
 
 .hero {
  min-height:100svh;
@@ -74,10 +87,12 @@ section {
  justify-content:center;
  align-items:center;
  text-align:center;
- background:
- radial-gradient(ellipse at center,rgba(87,28,53,.42),transparent 65%),
- linear-gradient(180deg,#08080c,#171017 65%,#09090d);
  padding:35px 24px;
+
+ background:
+ radial-gradient(ellipse at 50% 40%,#571c355c,transparent 65%),
+ radial-gradient(ellipse at bottom,#d5b16b12,transparent 55%),
+ linear-gradient(180deg,#08080c,#171017 65%,#09090d);
 }
 
 .eyebrow {
@@ -93,15 +108,17 @@ section {
  font-family:Cinzel,serif;
  font-size:clamp(32px,8vw,57px);
  font-weight:400;
- line-height:1.3;
+ line-height:1.35;
  max-width:800px;
 }
 
-.hero h1 span { color:var(--gold); }
+.hero h1 span {
+ color:var(--gold);
+}
 
 .hero .subtitle {
  margin-top:25px;
- font-size:23px;
+ font-size:24px;
  color:var(--champagne);
  font-style:italic;
 }
@@ -141,7 +158,11 @@ section {
  box-shadow:0 0 30px #d5b16b40;
 }
 
-.btn-wrap { margin-top:35px; }
+.btn-wrap {
+ margin-top:35px;
+}
+
+/* TÍTULOS */
 
 .section-label {
  color:var(--gold);
@@ -171,6 +192,8 @@ section {
  color:#ddd0c1;
 }
 
+/* INTRODUCCIÓN */
+
 .intro {
  background:linear-gradient(180deg,#09090d,#20111c,#09090d);
  text-align:center;
@@ -188,6 +211,12 @@ section {
  border:1px solid #b28b553b;
  background:linear-gradient(110deg,#ffffff07,#571c3521);
  text-align:left;
+ transition:.3s;
+}
+
+.chapter:hover {
+ border-color:#d5b16b88;
+ transform:translateY(-3px);
 }
 
 .chapter small {
@@ -210,17 +239,17 @@ section {
  margin-top:5px;
 }
 
-/* GALERÍA PROGRESIVA */
+/* GALERÍA */
 
 .memory {
- background:linear-gradient(180deg,#09090d,#191019,#09090d);
  text-align:center;
+ background:linear-gradient(180deg,#09090d,#191019,#09090d);
 }
 
-.memory.calm {
+.memory.sleeping {
  background:
- radial-gradient(ellipse at center,#eee0c50b,transparent 70%),
- #100d12;
+ radial-gradient(ellipse at center,#d5b16b13,transparent 70%),
+ linear-gradient(180deg,#100d12,#201522,#09090d);
 }
 
 .memory.portrait {
@@ -229,10 +258,16 @@ section {
  #100a11;
 }
 
-.memory.couple {
+.memory.school {
  background:
- radial-gradient(ellipse at center,#d5b16b18,transparent 70%),
- #09090d;
+ radial-gradient(ellipse at center,#eee0c510,transparent 70%),
+ #100e12;
+}
+
+.memory.together {
+ background:
+ radial-gradient(ellipse at center,#d5b16b24,transparent 70%),
+ linear-gradient(180deg,#120c12,#24131c,#09090d);
 }
 
 .photo-card {
@@ -244,18 +279,26 @@ section {
  transition:.4s;
 }
 
-.photo-card.calm-frame {
- background:linear-gradient(145deg,#eee0c5,#c7a879,#fff1d6,#9d7447);
+.photo-card:hover {
+ box-shadow:0 15px 65px #d5b16b20;
 }
 
-.photo-card.wine-frame {
+.sleeping-frame {
+ background:linear-gradient(145deg,#eee0c5,#b99764,#f4e8d3,#9d7447);
+}
+
+.portrait-frame {
  background:linear-gradient(145deg,#541d35,#d5b16b,#321323,#e6c68f);
 }
 
-.photo-card.final-frame {
+.school-frame {
+ background:linear-gradient(140deg,#d5b16b,#eee0c5,#74502a);
+}
+
+.final-frame {
  padding:15px;
  background:linear-gradient(135deg,#f0dfbd,#9d713c,#d5b16b,#f7e7c5);
- box-shadow:0 0 35px #d5b16b22,0 15px 55px #000a;
+ box-shadow:0 0 35px #d5b16b25,0 15px 55px #000a;
 }
 
 .photo-inner {
@@ -274,14 +317,15 @@ section {
 }
 
 .photo-inner img:hover {
- transform:scale(1.015);
+ transform:scale(1.012);
 }
 
 .photo-caption {
- padding:18px 8px 13px;
+ padding:19px 9px 14px;
  font-size:23px;
  font-style:italic;
  color:var(--champagne);
+ line-height:1.4;
 }
 
 .photo-number {
@@ -289,6 +333,7 @@ section {
  font-size:9px;
  color:var(--gold);
  letter-spacing:3px;
+ padding-bottom:5px;
 }
 
 .photo-placeholder {
@@ -303,6 +348,7 @@ section {
  font-family:Montserrat,sans-serif;
  font-size:11px;
  line-height:2;
+ overflow-wrap:anywhere;
 }
 
 .photo-placeholder strong {
@@ -321,8 +367,8 @@ section {
 
 .progress-bar {
  height:100%;
- background:var(--gold);
- transition:width .6s;
+ background:linear-gradient(90deg,var(--wine),var(--gold));
+ transition:width .7s;
 }
 
 .progress-label {
@@ -332,8 +378,6 @@ section {
  letter-spacing:2px;
  margin-top:12px;
 }
-
-.next-photo { margin-top:25px; }
 
 /* FUTURO */
 
@@ -356,6 +400,12 @@ section {
  padding:28px 15px;
  border:1px solid #c8a56b50;
  background:#ffffff05;
+ transition:.3s;
+}
+
+.future-card:hover {
+ border-color:var(--gold);
+ transform:translateY(-4px);
 }
 
 .future-card h3 {
@@ -386,6 +436,15 @@ section {
  background:linear-gradient(145deg,#f1e4ce,#dfc9a8);
  color:#30202a;
  box-shadow:0 15px 65px #0008;
+ position:relative;
+}
+
+.letter-paper:before {
+ content:"";
+ position:absolute;
+ inset:8px;
+ border:1px solid #9c784b45;
+ pointer-events:none;
 }
 
 .letter-paper .letter-top {
@@ -409,6 +468,7 @@ section {
  font-size:21px;
  line-height:1.7;
  margin-bottom:19px;
+ position:relative;
 }
 
 .letter-paper .signature {
@@ -440,7 +500,9 @@ section {
  line-height:1.4;
 }
 
-.final h2 span { color:var(--gold); }
+.final h2 span {
+ color:var(--gold);
+}
 
 .names {
  font-family:Cinzel,serif;
@@ -458,6 +520,15 @@ section {
  color:var(--gold);
 }
 
+.final-phrase {
+ margin-top:35px;
+ color:var(--gold);
+ font-style:italic;
+ font-size:23px;
+ max-width:500px;
+ line-height:1.5;
+}
+
 footer {
  padding:25px;
  text-align:center;
@@ -469,7 +540,7 @@ footer {
  z-index:1;
 }
 
-/* FOTOGRAFÍAS AMPLIADAS */
+/* VISOR DE FOTOGRAFÍAS */
 
 #lightbox {
  position:fixed;
@@ -479,7 +550,7 @@ footer {
  display:none;
  justify-content:center;
  align-items:center;
- padding:15px;
+ padding:20px;
 }
 
 #lightbox img {
@@ -487,6 +558,7 @@ footer {
  max-height:85svh;
  object-fit:contain;
  border:2px solid var(--gold);
+ box-shadow:0 0 35px #d5b16b30;
 }
 
 #lightbox button {
@@ -501,18 +573,50 @@ footer {
  font-family:Montserrat,sans-serif;
 }
 
+/* RESPONSIVE */
+
 @media(max-width:500px) {
- section { padding:70px 18px; }
+ section {
+  padding:70px 18px;
+ }
 
- .letter-paper { padding:27px 19px; }
+ .hero h1 {
+  font-size:clamp(31px,9vw,43px);
+ }
 
- .letter-paper p { font-size:19px; }
+ .letter-paper {
+  padding:27px 19px;
+ }
 
- .future-grid { gap:9px; }
+ .letter-paper p {
+  font-size:19px;
+ }
 
- .future-card { padding:22px 10px; }
+ .future-grid {
+  gap:9px;
+ }
 
- .photo-caption { font-size:21px; }
+ .future-card {
+  padding:22px 10px;
+ }
+
+ .photo-caption {
+  font-size:21px;
+ }
+
+ .eyebrow {
+  letter-spacing:3px;
+ }
+}
+
+@media(prefers-reduced-motion:reduce) {
+ *,
+ *:before,
+ *:after {
+  scroll-behavior:auto !important;
+  animation:none !important;
+  transition:none !important;
+ }
 }
 </style>
 </head>
@@ -520,6 +624,7 @@ footer {
 <body>
 
 <div id="particles"></div>
+
 
 <!-- PORTADA -->
 
@@ -578,14 +683,16 @@ footer {
   <br><br>
 
   Quizás hoy no podamos compartir tanto tiempo como nos
-  gustaría, quizás cada uno esté rodeado de su familia
-  y disfrutando este momento de una manera diferente.
-  Pero quería encontrar una forma de acompañarte,
-  incluso en medio de toda esta celebración.
+  gustaría. Quizás estés rodeada de tu familia, disfrutando
+  de cada instante de esta celebración. Y aunque no podamos
+  hablar demasiado, quería encontrar una forma de acompañarte,
+  incluso desde la distancia.
 
   <br><br>
 
   Por eso preparé este pequeño lugar para ti.
+  Un espacio donde puedas detenerte un momento,
+  sonreír y recordar lo bonito que fue llegar hasta aquí.
  </p>
 
  <div class="chapters">
@@ -612,47 +719,48 @@ footer {
 
  <div class="btn-wrap">
   <button class="btn" onclick="reveal('foto1')">
-   CONTINUAR CON NUESTROS RECUERDOS
+   COMENZAR NUESTROS RECUERDOS
   </button>
  </div>
 
 </section>
 
 
-<!-- FOTO 1: LOS DOS EN EL SALÓN -->
+<!-- FOTO 1: VALERIA DURMIENDO -->
 
-<section class="memory hidden" id="foto1">
+<section class="memory sleeping hidden" id="foto1">
 
  <div class="section-label">
-  Capítulo II · Aquellos días
+  Capítulo II · Un instante de ternura
  </div>
 
  <h2 class="section-title">
-  Aquellos días contigo
+  Hasta tus momentos de descanso son especiales
  </h2>
 
  <p class="section-text">
-  Entre clases, cuadernos y pequeños momentos, fuimos
-  construyendo recuerdos que hoy merecen quedarse
-  para siempre.
+  Quería comenzar esta pequeña historia con una imagen tuya,
+  mi preciosa. Una de esas escenas espontáneas que tienen
+  una ternura particular y que no necesitan ser perfectas
+  para convertirse en recuerdos bonitos.
 
   <br><br>
 
-  A veces no necesitábamos hacer nada extraordinario.
-  Bastaba con compartir el mismo espacio, estar cerquita
-  y convertir un día normal de colegio en un recuerdo bonito.
+  Porque no solamente guardo en mi corazón los grandes
+  momentos, también encuentro algo especial en esas
+  pequeñas escenas de tu día a día.
  </p>
 
- <div class="photo-card">
+ <div class="photo-card sleeping-frame">
 
   <div class="photo-inner" id="slot1"></div>
 
   <div class="photo-caption">
-   Qué bonito fue compartir tantos días de esta etapa contigo.
+   Mi niña preciosa, ojalá siempre encuentres momentos para descansar y sentirte feliz.
   </div>
 
   <div class="photo-number">
-   RECUERDO 01 · NUESTRA VIDA ESCOLAR
+   RECUERDO 01 · MI NIÑA BONITA
   </div>
 
  </div>
@@ -674,41 +782,46 @@ footer {
 </section>
 
 
-<!-- FOTO 2: VALERIA DESCANSANDO -->
+<!-- FOTO 2: RETRATO DE VALERIA -->
 
-<section class="memory calm hidden" id="foto2">
+<section class="memory portrait hidden" id="foto2">
 
  <div class="section-label">
-  Capítulo III · Los pequeños instantes
+  Capítulo III · La protagonista
  </div>
 
  <h2 class="section-title">
-  Un instante de tranquilidad
+  Hoy todas las felicitaciones llevan tu nombre
  </h2>
 
  <p class="section-text">
-  También hubo días de cansancio, momentos de tranquilidad
-  y pequeñas escenas que, sin saberlo, terminarían siendo
-  recuerdos muy especiales.
+  Y ahora quiero detenerme un momento para celebrar
+  a la persona que eres.
 
   <br><br>
 
-  No todos los momentos importantes tienen que ser
-  fotografías perfectas o grandes acontecimientos.
-  A veces son precisamente esos instantes sencillos
-  los que más cariño nos despiertan cuando miramos atrás.
+  Mi preciosa Valeria, hoy no quiero que olvides
+  lo importante que es este logro. Detrás de esta
+  fotografía hay una persona que ha recorrido su propio
+  camino, que ha tenido responsabilidades, días difíciles
+  y muchas razones para sentirse orgullosa.
+
+  <br><br>
+
+  Hoy quiero que sonrías, que disfrutes y que reconozcas
+  todo lo bonito que has conseguido.
  </p>
 
- <div class="photo-card calm-frame">
+ <div class="photo-card portrait-frame">
 
   <div class="photo-inner" id="slot2"></div>
 
   <div class="photo-caption">
-   Incluso los momentos más tranquilos forman parte de nuestra historia.
+   La protagonista de este día tiene un nombre que adoro: Valeria.
   </div>
 
   <div class="photo-number">
-   RECUERDO 02 · UN PEQUEÑO INSTANTE
+   RECUERDO 02 · MI PRECIOSA VALERIA
   </div>
 
  </div>
@@ -723,52 +836,54 @@ footer {
 
  <div class="btn-wrap">
   <button class="btn" onclick="reveal('foto3')">
-   CONTINUAR CON ESTA HISTORIA
+   CONTINUAR CON NUESTRA HISTORIA
   </button>
  </div>
 
 </section>
 
 
-<!-- FOTO 3: RETRATO DE VALERIA -->
+<!-- FOTO 3: LOS DOS EN EL SALÓN -->
 
-<section class="memory portrait hidden" id="foto3">
+<section class="memory school hidden" id="foto3">
 
  <div class="section-label">
-  Capítulo IV · Para ti, mi amor
+  Capítulo IV · Aquellos días contigo
  </div>
 
  <h2 class="section-title">
-  La protagonista de este recuerdo
+  Los días que se convirtieron en recuerdos
  </h2>
 
  <p class="section-text">
-  Y entre todos los recuerdos de esta etapa, hay alguien
-  a quien hoy quiero dedicarle una felicitación
-  especialmente grande: tú, mi preciosa Valeria.
+  Entre clases, cuadernos, pupitres y tantos días
+  compartidos, fuimos construyendo recuerdos que hoy
+  merecen quedarse guardados.
 
   <br><br>
 
-  Hoy quiero que te mires con orgullo, que reconozcas
-  todo lo que has conseguido y que nunca olvides
-  lo mucho que vales.
+  Qué bonito es mirar atrás y pensar que alguna vez
+  todo esto formaba parte de nuestra rutina.
+  Que nos encontrábamos en el colegio, compartíamos
+  espacios y vivíamos pequeños momentos sin imaginar
+  cuánto los valoraríamos después.
 
   <br><br>
 
-  Esta graduación también es tuya, mi princesa,
-  y merece celebrarse de una manera muy especial.
+  Quizás extrañemos algunas de estas cosas,
+  pero siempre podremos volver a ellas con una sonrisa.
  </p>
 
- <div class="photo-card wine-frame">
+ <div class="photo-card school-frame">
 
   <div class="photo-inner" id="slot3"></div>
 
   <div class="photo-caption">
-   Hoy la celebración también tiene tu nombre, mi preciosa.
+   De todos aquellos días, muchos se quedarán para siempre en mi memoria.
   </div>
 
   <div class="photo-number">
-   RECUERDO 03 · MI VALERIA
+   RECUERDO 03 · NUESTRA VIDA ESCOLAR
   </div>
 
  </div>
@@ -783,40 +898,42 @@ footer {
 
  <div class="btn-wrap">
   <button class="btn" onclick="reveal('foto4')">
-   UN ÚLTIMO RECUERDO PARA NOSOTROS
+   DESCUBRIR NUESTRO ÚLTIMO RECUERDO
   </button>
  </div>
 
 </section>
 
 
-<!-- FOTO 4: LOS DOS JUNTOS -->
+<!-- FOTO 4: JUAN Y VALERIA JUNTOS -->
 
-<section class="memory couple hidden" id="foto4">
+<section class="memory together hidden" id="foto4">
 
  <div class="section-label">
-  Capítulo V · Un recuerdo de los dos
+  Capítulo V · Una historia compartida
  </div>
 
  <h2 class="section-title">
-  Un recuerdo para guardar siempre
+  Y al final, nosotros
  </h2>
 
  <p class="section-text">
-  Y si pudiera guardar una imagen de esta etapa para
-  volver a ella algún día, elegiría una en la que
-  estemos los dos.
+  Quería que nuestra galería terminara con una fotografía
+  de los dos, porque esta etapa no solamente está llena
+  de recuerdos individuales.
 
   <br><br>
 
-  Porque compartimos una parte de nuestras vidas,
-  coincidimos en tantos días y llegamos juntos
-  a este momento tan importante.
+  También está llena de momentos en los que coincidimos,
+  de días en los que compartimos el mismo camino
+  y de una historia que tuvimos la fortuna de vivir.
 
   <br><br>
 
-  Quizás dentro de muchos años miremos esta fotografía
-  y recordemos lo bonito que fue vivir esta etapa.
+  Hoy nos graduamos, mi amor. Y aunque después de este día
+  vendrán nuevos lugares, responsabilidades y caminos,
+  siempre podremos recordar que hubo una etapa
+  en la que compartimos tantas cosas bonitas.
  </p>
 
  <div class="photo-card final-frame">
@@ -824,7 +941,7 @@ footer {
   <div class="photo-inner" id="slot4"></div>
 
   <div class="photo-caption">
-   Dos personas, una etapa compartida y un recuerdo que siempre podremos volver a mirar.
+   Dos estudiantes, dos caminos y un recuerdo que siempre será nuestro.
   </div>
 
   <div class="photo-number">
@@ -841,9 +958,16 @@ footer {
   ÚLTIMO RECUERDO · 4 DE 4
  </div>
 
+ <div class="line"></div>
+
+ <p class="section-text">
+  Pero nuestra historia no termina en esta fotografía.
+  Todavía quedan muchísimas páginas por escribir.
+ </p>
+
  <div class="btn-wrap">
   <button class="btn" onclick="reveal('futuro')">
-   DESCUBRIR LO QUE VIENE PARA NOSOTROS ✦
+   CONTINUAR HACIA NUESTRO FUTURO ✦
   </button>
  </div>
 
@@ -863,9 +987,17 @@ footer {
   dos sueños por cumplir.
  </h2>
 
+ <div class="line"></div>
+
  <p class="section-text">
   Hoy celebramos todo lo que conseguimos,
   pero también todo lo que todavía podemos alcanzar.
+
+  <br><br>
+
+  Se cierra una etapa que nos acompañó durante
+  tanto tiempo, pero comienza otra en la que
+  tendremos nuevas oportunidades para crecer.
  </p>
 
  <div class="future-grid">
@@ -873,9 +1005,9 @@ footer {
   <div class="future-card">
    <h3>TUS SUEÑOS</h3>
    <p>
-    Que cada meta que guardas en tu corazón
-    encuentre su camino. Que nunca te falten
-    motivos para luchar por lo que deseas.
+    Deseo que cada meta que guardas en tu corazón
+    encuentre su camino. Que nunca te falten fuerzas,
+    oportunidades y motivos para seguir adelante.
    </p>
   </div>
 
@@ -883,8 +1015,8 @@ footer {
    <h3>MIS SUEÑOS</h3>
    <p>
     Seguir creciendo, aprendiendo y construyendo
-    mi futuro, sin dejar de perseguir todo
-    aquello que quiero conseguir.
+    mi futuro, sin dejar de luchar por aquello
+    que quiero conseguir.
    </p>
   </div>
 
@@ -897,8 +1029,9 @@ footer {
 
   <br><br>
 
-  Que esta nueva etapa nos encuentre con ilusión,
-  valentía y muchísimos sueños por cumplir.
+  Y aunque nuestros caminos tengan nuevas direcciones,
+  espero que nunca dejemos de celebrar cada logro,
+  cada pequeño avance y cada sueño cumplido.
  </p>
 
  <div class="btn-wrap">
@@ -910,7 +1043,7 @@ footer {
 </section>
 
 
-<!-- CARTA -->
+<!-- CARTA DE GRADUACIÓN -->
 
 <section class="letter hidden" id="carta">
 
@@ -981,6 +1114,13 @@ footer {
   </p>
 
   <p>
+   Quiero que sepas que, incluso si hoy no podemos
+   compartir tantos momentos como quisiéramos,
+   no quería dejar pasar esta fecha sin hacerte sentir
+   lo especial que eres para mí.
+  </p>
+
+  <p>
    ¡FELICIDADES, MI AMOR! Que este sea el comienzo
    de muchísimas cosas bonitas para ti.
   </p>
@@ -1001,12 +1141,12 @@ footer {
 </section>
 
 
-<!-- FINAL -->
+<!-- CIERRE CINEMATOGRÁFICO -->
 
 <section class="final hidden" id="final">
 
  <div class="section-label">
-  Un nuevo comienzo
+  Epílogo · Un nuevo comienzo
  </div>
 
  <h2>
@@ -1019,6 +1159,11 @@ footer {
  <p class="section-text">
   Feliz graduación, mi preciosa.<br>
   Estoy muy orgulloso de ti.
+
+  <br><br>
+
+  Disfruta muchísimo tu día, sonríe,
+  celebra y guarda cada instante bonito.
  </p>
 
  <div class="names">
@@ -1029,8 +1174,14 @@ footer {
   30 · 11 · 2026
  </small>
 
- <p style="margin-top:35px;color:#d5b16b;font-style:italic;font-size:22px">
-  Este capítulo siempre será nuestro.
+ <p class="final-phrase">
+  Este capítulo siempre será nuestro. ❤️
+ </p>
+
+ <div class="line"></div>
+
+ <p style="font-family:Montserrat,sans-serif;font-size:9px;letter-spacing:3px;color:#c0b5a6">
+  GRACIAS POR COMPARTIR ESTA ETAPA CONMIGO
  </p>
 
 </section>
@@ -1049,7 +1200,9 @@ footer {
   CERRAR ✕
  </button>
 
- <img id="lightbox-img" src="" alt="Fotografía ampliada"
+ <img id="lightbox-img"
+      src=""
+      alt="Fotografía ampliada"
       onclick="event.stopPropagation()">
 
 </div>
@@ -1059,7 +1212,7 @@ footer {
 
 /* PARTÍCULAS */
 
-const particles = document.getElementById('particles');
+const particles=document.getElementById('particles');
 
 for(let i=0;i<35;i++){
 
@@ -1078,45 +1231,40 @@ for(let i=0;i<35;i++){
 }
 
 
-/* FOTOGRAFÍAS Y ORDEN DEFINITIVO */
-
-/*
- FOTO 1: salón, los dos juntos.
- FOTO 2: Valeria descansando.
- FOTO 3: retrato de Valeria.
- FOTO 4: los dos en las sillas azules.
-
- Se conservan los nombres originales.
+/* FOTOGRAFÍAS
+   ORDEN DEFINITIVO
 */
 
 const photos=[
 
  {
   id:'slot1',
-  file:'IMG-20251014-WA0021.jpg',
-  title:'Nuestros días en el colegio'
+  file:'IMG_20260513_161402.jpg',
+  title:'Valeria descansando'
  },
 
  {
   id:'slot2',
-  file:'IMG_20260513_161402.jpg',
-  title:'Un instante de tranquilidad'
+  file:'IMG_20260701_121039.jpg',
+  title:'Valeria en su uniforme'
  },
 
  {
   id:'slot3',
-  file:'IMG_20260701_121039.jpg',
-  title:'Valeria'
+  file:'IMG-20251014-WA0021.jpg',
+  title:'Juan y Valeria en el salón'
  },
 
  {
   id:'slot4',
   file:'IMG-20250919-WA0008.jpeg',
-  title:'Juan y Valeria'
+  title:'Juan y Valeria juntos'
  }
 
 ];
 
+
+/* CARGAR FOTOGRAFÍAS */
 
 photos.forEach(photo=>{
 
@@ -1131,11 +1279,11 @@ photos.forEach(photo=>{
  img.onerror=()=>{
 
   slot.innerHTML=
-  '<div class="photo-placeholder">'+
-  '<strong>Tu fotografía aquí</strong>'+
-  'No se pudo cargar '+photo.file+
-  '. Comprueba que el nombre y la ubicación sean correctos.'+
-  '</div>';
+   '<div class="photo-placeholder">'+
+   '<strong>Fotografía no encontrada</strong>'+
+   'Comprueba el nombre del archivo: '+photo.file+
+   '<br>Debe estar en la misma carpeta que index.html.'+
+   '</div>';
 
  };
 
@@ -1148,11 +1296,33 @@ photos.forEach(photo=>{
 
 /* NAVEGACIÓN PROGRESIVA */
 
+const order=[
+ 'introduccion',
+ 'foto1',
+ 'foto2',
+ 'foto3',
+ 'foto4',
+ 'futuro',
+ 'carta',
+ 'final'
+];
+
+let currentStep=-1;
+
 function reveal(id){
 
  const section=document.getElementById(id);
 
  if(!section)return;
+
+ const index=order.indexOf(id);
+
+ if(index===-1)return;
+
+ // Solo permite avanzar al siguiente capítulo.
+ if(index>currentStep+1)return;
+
+ currentStep=Math.max(currentStep,index);
 
  section.classList.remove('hidden');
 
@@ -1163,12 +1333,12 @@ function reveal(id){
    block:'start'
   });
 
- },80);
+ },100);
 
 }
 
 
-/* AMPLIAR FOTOGRAFÍAS */
+/* VISOR DE FOTOGRAFÍAS */
 
 function openLightbox(src){
 
@@ -1180,17 +1350,23 @@ function openLightbox(src){
 
  box.style.display='flex';
 
+ document.body.style.overflow='hidden';
+
 }
 
 
 function closeLightbox(){
 
- document.getElementById('lightbox').style.display='none';
+ const box=document.getElementById('lightbox');
+
+ box.style.display='none';
+
+ document.body.style.overflow='';
 
 }
 
 
-/* CERRAR VISOR CON ESC */
+/* CERRAR CON ESC */
 
 document.addEventListener('keydown',e=>{
 
@@ -1201,4 +1377,4 @@ document.addEventListener('keydown',e=>{
 </script>
 
 </body>
- </html> 
+ </html>

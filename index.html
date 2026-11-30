@@ -618,6 +618,39 @@ footer {
   transition:none !important;
  }
 }
+
+ 
+/* MEJORA DE LEGIBILIDAD DE LOS RECUERDOS */
+.photo-caption {
+    color: #4A1930 !important;
+    opacity: 1 !important;
+    text-shadow: none !important;
+    font-weight: 600;
+}
+
+/* Dedicatoria pequeña debajo de la frase */
+.photo-caption span {
+    display: block;
+    color: #80551E !important;
+    opacity: 1 !important;
+    font-weight: 600;
+    text-shadow: none !important;
+}
+
+/* Mejor contraste en pantallas pequeñas */
+@media (max-width: 600px) {
+    .photo-caption {
+        font-size: 1.25rem;
+        line-height: 1.7;
+    }
+
+    .photo-caption span {
+        font-size: 0.75rem;
+        letter-spacing: 3px;
+    }
+}
+
+ 
 </style>
 </head>
 
